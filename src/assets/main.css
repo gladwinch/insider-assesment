@@ -1,0 +1,57 @@
+@import './base.css';
+
+#app {
+  /* max-width: 1280px; */
+  margin: 0 auto;
+  font-weight: normal;
+  height: 100vh;
+}
+
+button {
+    padding: 6px;
+    padding: 10px;
+    background-color: #EBEBEB;
+    text-decoration: uppercase;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #EEEEEE;
+}
+
+.red {
+    background-color: #F09087
+}
+
+.yellow {
+    background-color: #F2EB67
+}
+
+.blue {
+    background-color: #5288EE;
+}
+
+.green {
+    background-color: #A0D179;
+}
+
+.olive-green {
+    background-color: #577B3B;
+}
+
+.dark-red {
+    background-color: #E1745E
+}
+
+.grey {
+    background-color: #EBEBEB;
+}
+
+.header {
+	padding: 10px 12px;
+	font-weight: 600;
+	font-size: 18px;
+	border-bottom: 2px solid #7a7a7a;
+	text-align: center;
+    color: black
+}
